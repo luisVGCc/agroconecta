@@ -1,0 +1,65 @@
+---
+layout: default
+title: Información agrícola
+permalink: /modulos/agricola/
+---
+
+<section class="agricola-header">
+    <div class="container">
+        <a href="{{ '/' | relative_url }}" class="back-link">
+            ← Volver al inicio
+        </a>
+
+        <span class="section-label">MÓDULO 01</span>
+
+        <h1>Información agrícola</h1>
+
+        <p>
+            Explora el catálogo de cultivos y consulta información
+            organizada del sector agrícola.
+        </p>
+    </div>
+</section>
+
+<section class="agricola-content container"
+         id="agricola-app"
+         data-json="{{ '/datos/agricola/cultivos.json' | relative_url }}">
+
+    <div class="catalog-header">
+        <div>
+            <h2>Catálogo de cultivos</h2>
+            <p>Busca y explora los cultivos disponibles.</p>
+        </div>
+
+        <span id="total-cultivos" class="total-badge">
+            Cargando...
+        </span>
+    </div>
+
+    <div class="catalog-controls">
+        <input
+            type="search"
+            id="busqueda-cultivo"
+            placeholder="Buscar cultivo..."
+            aria-label="Buscar cultivo"
+        >
+
+        <select id="filtro-categoria" aria-label="Filtrar por categoría">
+            <option value="">Todas las categorías</option>
+        </select>
+    </div>
+
+    <div id="estado-carga" class="loading-message">
+        Cargando información agrícola...
+    </div>
+
+    <div id="lista-cultivos" class="crop-grid"></div>
+
+    <p class="data-notice">
+        Información descriptiva de demostración.
+        No constituye una estadística oficial.
+    </p>
+
+</section>
+
+<script src="{{ '/assets/js/agricola.js' | relative_url }}" defer></script>
