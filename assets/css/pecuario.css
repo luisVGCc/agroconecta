@@ -1,0 +1,146 @@
+
+.pecuario-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 30px 20px;
+}
+
+.pecuario-header {
+    margin-bottom: 35px;
+}
+
+.pecuario-tag {
+    color: #36834c;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.pecuario-header h1 {
+    font-size: 34px;
+    margin: 12px 0;
+}
+
+.pecuario-header p {
+    color: #777;
+    max-width: 650px;
+    line-height: 1.7;
+}
+
+.pecuario-panel {
+    background: #fff;
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.05);
+}
+
+.pecuario-controles {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.pecuario-controles input,
+.pecuario-controles select {
+    padding: 13px;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+    font-size: 14px;
+    flex: 1;
+    min-width: 0;
+}
+
+.pecuario-resumen {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 20px;
+    color: #666;
+    font-size: 13px;
+}
+
+.pecuario-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+    gap: 22px;
+}
+
+.pecuario-card {
+    border: 1px solid #e8e8e8;
+    border-radius: 10px;
+    overflow: hidden;
+    background: #fff;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.pecuario-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+}
+
+.pecuario-imagen {
+    height: 160px;
+    background: #edf3ed;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 55px;
+    overflow: hidden;
+}
+
+.pecuario-imagen img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.pecuario-card-contenido {
+    padding: 18px;
+}
+
+.pecuario-categoria {
+    display: inline-block;
+    background: #eaf4eb;
+    color: #36834c;
+    padding: 5px 9px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.pecuario-card h2 {
+    margin: 12px 0 5px;
+    font-size: 21px;
+}
+
+.pecuario-cientifico {
+    color: #888;
+    font-size: 13px;
+    font-style: italic;
+}
+
+.pecuario-card p {
+    font-size: 13px;
+    line-height: 1.6;
+    color: #666;
+}
+
+.pecuario-nota {
+    margin-top: 25px;
+    font-size: 12px;
+    color: #888;
+}
+
+@media (max-width: 600px) {
+    .pecuario-controles {
+        flex-direction: column;
+    }
+
+    .pecuario-resumen {
+        flex-direction: column;
+    }
+
+    .pecuario-header h1 {
+        font-size: 27px;
+    }
+}
