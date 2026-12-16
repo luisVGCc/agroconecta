@@ -1,0 +1,53 @@
+
+---
+layout: default
+title: Información pecuaria
+permalink: /modulos/pecuario/
+---
+
+<div class="pecuario-container" id="pecuario-app"
+     data-json="{{ '/datos/pecuario/especies.json' | relative_url }}">
+
+  <header class="pecuario-header">
+    <span class="pecuario-tag">AGROCONECTA / MÓDULOS</span>
+    <h1>Información pecuaria</h1>
+    <p>
+      Consulta información descriptiva sobre las principales
+      especies pecuarias de importancia agropecuaria.
+    </p>
+  </header>
+
+  <section class="pecuario-panel">
+
+    <div class="pecuario-controles">
+      <input
+        type="search"
+        id="busqueda-especie"
+        placeholder="Buscar especie..."
+        aria-label="Buscar especie"
+      >
+
+      <select id="filtro-especie" aria-label="Filtrar por categoría">
+        <option value="">Todas las categorías</option>
+      </select>
+    </div>
+
+    <div class="pecuario-resumen">
+      <p id="total-especies">0 especies encontradas</p>
+      <span id="estado-carga">Cargando información...</span>
+    </div>
+
+    <div id="lista-especies" class="pecuario-grid"></div>
+
+  </section>
+
+  <footer class="pecuario-nota">
+    <p>
+      Información demostrativa. Las características y razas
+      deben contrastarse con fuentes técnicas oficiales.
+    </p>
+  </footer>
+
+</div>
+
+<script src="{{ '/assets/js/pecuario.js' | relative_url }}" defer></script>

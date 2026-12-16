@@ -1,0 +1,97 @@
+
+{
+  "titulo": "Catálogo de especies pecuarias",
+  "version": "1.0",
+  "tipo": "datos_demostrativos",
+  "aviso": "Contenido demostrativo. No representa estadísticas oficiales.",
+  "especies": [
+    {
+      "id": 1,
+      "nombre": "Bovino",
+      "nombre_cientifico": "Bos taurus",
+      "categoria": "Ganado mayor",
+      "descripcion": "Animal criado principalmente para la producción de leche y carne.",
+      "produccion": ["Leche", "Carne"],
+      "razas": ["Holstein", "Brown Swiss", "Jersey", "Brahman"],
+      "icono": "🐄",
+      "imagen": ""
+    },
+    {
+      "id": 2,
+      "nombre": "Ovino",
+      "nombre_cientifico": "Ovis aries",
+      "categoria": "Ganado menor",
+      "descripcion": "Especie criada para obtener lana, carne y otros productos.",
+      "produccion": ["Lana", "Carne"],
+      "razas": ["Corriedale", "Merino", "Hampshire Down", "Criollo"],
+      "icono": "🐑",
+      "imagen": ""
+    },
+    {
+      "id": 3,
+      "nombre": "Porcino",
+      "nombre_cientifico": "Sus scrofa domesticus",
+      "categoria": "Ganado menor",
+      "descripcion": "Especie destinada principalmente a la producción de carne.",
+      "produccion": ["Carne"],
+      "razas": ["Landrace", "Yorkshire", "Duroc", "Pietrain"],
+      "icono": "🐖",
+      "imagen": ""
+    },
+    {
+      "id": 4,
+      "nombre": "Caprino",
+      "nombre_cientifico": "Capra hircus",
+      "categoria": "Ganado menor",
+      "descripcion": "Especie adaptada a diferentes condiciones ambientales y sistemas de crianza.",
+      "produccion": ["Leche", "Carne", "Piel"],
+      "razas": ["Saanen", "Alpina", "Anglo-Nubian", "Criolla"],
+      "icono": "🐐",
+      "imagen": ""
+    },
+    {
+      "id": 5,
+      "nombre": "Alpaca",
+      "nombre_cientifico": "Vicugna pacos",
+      "categoria": "Camélido sudamericano",
+      "descripcion": "Camélido doméstico criado principalmente por la calidad de su fibra.",
+      "produccion": ["Fibra"],
+      "razas": ["Huacaya", "Suri"],
+      "icono": "🦙",
+      "imagen": ""
+    },
+    {
+      "id": 6,
+      "nombre": "Llama",
+      "nombre_cientifico": "Lama glama",
+      "categoria": "Camélido sudamericano",
+      "descripcion": "Camélido doméstico utilizado para fibra, carne y carga.",
+      "produccion": ["Fibra", "Carne", "Carga"],
+      "razas": ["Q'ara", "Ch'aku"],
+      "icono": "🦙",
+      "imagen": ""
+    },
+    {
+      "id": 7,
+      "nombre": "Cuy",
+      "nombre_cientifico": "Cavia porcellus",
+      "categoria": "Animal menor",
+      "descripcion": "Especie de importancia en la producción familiar y comercial de carne.",
+      "produccion": ["Carne"],
+      "razas": ["Perú", "Andina", "Inti"],
+      "icono": "🐹",
+      "imagen": ""
+    },
+    {
+      "id": 8,
+      "nombre": "Ave de corral",
+      "nombre_cientifico": "Gallus gallus domesticus",
+      "categoria": "Avicultura",
+      "descripcion": "Ave criada principalmente para la producción de carne y huevos.",
+      "produccion": ["Carne", "Huevos"],
+      "razas": ["Leghorn", "Rhode Island Red", "Plymouth Rock"],
+      "icono": "🐔",
+      "imagen": ""
+    }
+  ]
+}
