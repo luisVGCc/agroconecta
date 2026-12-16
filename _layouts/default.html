@@ -17,6 +17,10 @@
 
     <link rel="stylesheet"
           href="{{ '/assets/css/style.css' | relative_url }}">
+	{% if page.url contains '/modulos/agricola' %}
+	<link rel="stylesheet"
+     	 href="{{ '/assets/css/agricola.css' | relative_url }}">
+	{% endif %}
 </head>
 
 <body>
