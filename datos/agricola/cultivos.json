@@ -1,0 +1,52 @@
+
+{
+  "titulo": "Catálogo de cultivos agrícolas",
+  "version": "1.0",
+  "tipo_datos": "catalogo_descriptivo",
+  "nota": "Catálogo inicial de demostración. No representa estadísticas oficiales de producción.",
+  "cultivos": [
+    {
+      "id": 1,
+      "nombre": "Papa",
+      "nombre_cientifico": "Solanum tuberosum",
+      "categoria": "Tubérculo",
+      "descripcion": "Cultivo alimentario de gran importancia para la agricultura peruana."
+    },
+    {
+      "id": 2,
+      "nombre": "Quinua",
+      "nombre_cientifico": "Chenopodium quinoa",
+      "categoria": "Grano andino",
+      "descripcion": "Grano andino de alto valor nutricional y tradición productiva."
+    },
+    {
+      "id": 3,
+      "nombre": "Maíz",
+      "nombre_cientifico": "Zea mays",
+      "categoria": "Cereal",
+      "descripcion": "Cultivo utilizado para alimentación humana, animal y diversos procesos agroindustriales."
+    },
+    {
+      "id": 4,
+      "nombre": "Café",
+      "nombre_cientifico": "Coffea arabica",
+      "categoria": "Cultivo permanente",
+      "descripcion": "Producto agrícola de importancia comercial para distintas zonas productoras del Perú."
+    },
+    {
+      "id": 5,
+      "nombre": "Arroz",
+      "nombre_cientifico": "Oryza sativa",
+      "categoria": "Cereal",
+      "descripcion": "Cereal ampliamente utilizado en la alimentación de la población."
+    },
+    {
+      "id": 6,
+      "nombre": "Palta",
+      "nombre_cientifico": "Persea americana",
+      "categoria": "Frutal",
+      "descripcion": "Fruta de importancia para el mercado nacional y la exportación."
+    }
+  ]
+}
+
