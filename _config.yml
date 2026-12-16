@@ -1,0 +1,20 @@
+
+title: "AGROCONECTA"
+description: "Plataforma inteligente de integración y consulta de información agropecuaria del Perú"
+
+baseurl: "/agroconecta"
+url: "https://luisvgcc.github.io"
+
+lang: es
+
+markdown: kramdown
+
+plugins: []
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - README.md
+  - documentacion
+
