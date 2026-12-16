@@ -1,0 +1,14 @@
+# Archivos generados por Jekyll
+_site/
+.sass-cache/
+.jekyll-cache/
+.jekyll-metadata
+
+# Dependencias locales
+.bundle/
+vendor/
+
+# Archivos temporales
+*.swp
+*~
+.DS_Store
