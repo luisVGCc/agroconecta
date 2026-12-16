@@ -1,0 +1,57 @@
+
+<!DOCTYPE html>
+<html lang="{{ site.lang | default: 'es' }}">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>
+        {% if page.title %}
+            {{ page.title }} | {{ site.title }}
+        {% else %}
+            {{ site.title }}
+        {% endif %}
+    </title>
+
+    <meta name="description" content="{{ site.description }}">
+
+    <link rel="stylesheet"
+          href="{{ '/assets/css/style.css' | relative_url }}">
+</head>
+
+<body>
+
+    <header class="site-header">
+        <div class="container header-content">
+
+            <a class="brand" href="{{ '/' | relative_url }}">
+                <span class="brand-icon">A</span>
+                <span>AGRO<span class="brand-highlight">CONECTA</span></span>
+            </a>
+
+            <nav class="main-nav">
+                <a href="#inicio">Inicio</a>
+                <a href="#plataforma">Plataforma</a>
+                <a href="#modulos">Módulos</a>
+                <a href="#nosotros">Proyecto</a>
+            </nav>
+
+        </div>
+    </header>
+
+    <main>
+        {{ content }}
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>
+                AGROCONECTA V1.0 |
+                Plataforma de información agropecuaria del Perú
+            </p>
+            <p>© {{ site.time | date: "%Y" }} AGROCONECTA</p>
+        </div>
+    </footer>
+
+</body>
+</html>
